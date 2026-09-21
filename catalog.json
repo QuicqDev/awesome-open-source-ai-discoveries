@@ -184,6 +184,21 @@
       "verification": "documentation-reviewed"
     },
     {
+      "id": "orkas-video-studio",
+      "name": "OrkasVideoStudio",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "category": "Images and video",
+      "summary": "Drive video composition, editing and transcription from a coding agent through a CLI or MCP server, with an editable plan.json timeline.",
+      "use_case": "Create an explainer, add captions or tighten supplied footage while keeping the timeline inspectable and re-renderable.",
+      "requirements": "Node.js 22 or newer plus FFmpeg and FFprobe; install from source while the npm packages are pending. Local composition, editing and transcription need no provider key.",
+      "caveat": "Optional image, video and speech generation uses separately configured provider credentials and may incur provider costs. This entry is documentation-reviewed and does not claim a local runtime test.",
+      "source_urls": [
+        "https://github.com/Orkas-AI/Orkas-VideoStudio"
+      ],
+      "reviewed_on": "2026-09-21",
+      "verification": "documentation-reviewed"
+    },
+    {
       "id": "audio-separator",
       "name": "Audio Separator",
       "url": "https://github.com/nomadkaraoke/python-audio-separator",
