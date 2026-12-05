@@ -2,7 +2,7 @@
 
 Explore creative open-source AI projects for 3D, images, video, music, speech and documents, with upstream examples, setup notes and limitations.
 
-**15 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/llms.txt)
+**16 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/llms.txt)
 
 Find projects whose result is easy to understand: an image becomes a 3D object, a recording becomes editable notes, or a drawing becomes an animation. Discoveries are editorial picks, not a ranking by stars or a claim that every project is new. Research demos and archived projects are labeled when included.
 
@@ -69,6 +69,7 @@ Hardware requirements depend on model, quantization, context length and workload
 | Project | Useful for | Setup and requirements |
 |---|---|---|
 | [Animated Drawings](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/projects/animated-drawings.md) · [upstream](https://github.com/facebookresearch/AnimatedDrawings) · [demo / examples](https://sketch.metademolab.com/) | Make a hand-drawn character move in a creative coding or educational experiment. | Follow the repository's Python and Conda setup; included example configurations demonstrate rendering an interactive scene. |
+| [Whiteboard AI Tutor](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/projects/whiteboard-ai-tutor.md) · [upstream](https://github.com/molly554/whiteboard-ai-tutor) · [demo / examples](https://github.com/molly554/whiteboard-ai-tutor) | Inspect how valid model-generated drawing instructions can still yield an incorrect visual explanation. | Browser for recorded lesson playback; Python and user-provided model API keys for new generation. |
 
 ## Frequently asked questions
 
@@ -576,3 +577,35 @@ Use the upstream documentation for installation and examples. We link to the cre
 ## Improve this entry
 
 Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/CONTRIBUTING.md). Entry ID: `animated-drawings`.
+
+
+# Whiteboard AI Tutor: Inspect how valid model-generated drawing instructions can still yield an incorrect visual explanation
+
+Render structured drawing instructions as replayable whiteboard explanations and compare model outputs.
+
+## Demo or examples
+
+[Explore the creator’s demo or examples](https://github.com/molly554/whiteboard-ai-tutor)
+
+Upstream examples; generation limits described in README
+
+[Upstream project](https://github.com/molly554/whiteboard-ai-tutor) · [Back to collection](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#playful-experiments)
+
+| Field | Details |
+|---|---|
+| Category | Playful experiments |
+| Use case | Inspect how valid model-generated drawing instructions can still yield an incorrect visual explanation. |
+| Requirements | Browser for recorded lesson playback; Python and user-provided model API keys for new generation. |
+| Caveat | Maintainer-run small-sample comparisons do not establish independent classroom learning outcomes. |
+| Evidence | documentation-reviewed |
+| Documentation reviewed | 2026-12-05 |
+
+## Sources and getting started
+
+[Source 1](https://github.com/molly554/whiteboard-ai-tutor) · [Source 2](https://github.com/molly554/whiteboard-ai-tutor/blob/main/README.md)
+
+Use the upstream documentation for installation and examples. We link to the creator’s demonstrations rather than presenting their work as our own. Confirm current software and model terms before use.
+
+## Improve this entry
+
+Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/CONTRIBUTING.md). Entry ID: `whiteboard-ai-tutor`.

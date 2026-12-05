@@ -2,7 +2,7 @@
 
 Explore creative open-source AI projects for 3D, images, video, music, speech and documents, with upstream examples, setup notes and limitations.
 
-**15 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
+**16 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
 
 Find projects whose result is easy to understand: an image becomes a 3D object, a recording becomes editable notes, or a drawing becomes an animation. Discoveries are editorial picks, not a ranking by stars or a claim that every project is new. Research demos and archived projects are labeled when included.
 
@@ -69,6 +69,7 @@ Hardware requirements depend on model, quantization, context length and workload
 | Project | Useful for | Setup and requirements |
 |---|---|---|
 | [Animated Drawings](projects/animated-drawings.md) · [upstream](https://github.com/facebookresearch/AnimatedDrawings) · [demo / examples](https://sketch.metademolab.com/) | Make a hand-drawn character move in a creative coding or educational experiment. | Follow the repository's Python and Conda setup; included example configurations demonstrate rendering an interactive scene. |
+| [Whiteboard AI Tutor](projects/whiteboard-ai-tutor.md) · [upstream](https://github.com/molly554/whiteboard-ai-tutor) · [demo / examples](https://github.com/molly554/whiteboard-ai-tutor) | Inspect how valid model-generated drawing instructions can still yield an incorrect visual explanation. | Browser for recorded lesson playback; Python and user-provided model API keys for new generation. |
 
 ## Frequently asked questions
 
