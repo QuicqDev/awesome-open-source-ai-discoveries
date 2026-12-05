@@ -299,6 +299,24 @@
       ],
       "reviewed_on": "2026-09-12",
       "verification": "documentation-reviewed"
+    },
+    {
+      "id": "viralforge",
+      "name": "ViralForge",
+      "url": "https://github.com/fendouai/ViralForge",
+      "demo_url": "https://github.com/fendouai/ViralForge",
+      "demo_note": "Upstream examples; generation limits described in README",
+      "category": "Images and video",
+      "summary": "Analyze local video structure and export editable projects through CLI and MCP.",
+      "use_case": "Inspect pacing and reuse an editable video project structure in a coding-agent workflow.",
+      "requirements": "Node.js, Python, FFmpeg and the documented local analysis dependencies.",
+      "caveat": "Semantic web demo reports are fixtures and video-generation adapters are incomplete.",
+      "source_urls": [
+        "https://github.com/fendouai/ViralForge",
+        "https://github.com/fendouai/ViralForge/blob/main/README.md"
+      ],
+      "reviewed_on": "2026-12-05",
+      "verification": "documentation-reviewed"
     }
   ],
   "related": [
