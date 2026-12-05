@@ -299,6 +299,24 @@
       ],
       "reviewed_on": "2026-09-12",
       "verification": "documentation-reviewed"
+    },
+    {
+      "id": "whiteboard-ai-tutor",
+      "name": "Whiteboard AI Tutor",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "demo_url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "demo_note": "Upstream examples; generation limits described in README",
+      "category": "Playful experiments",
+      "summary": "Render structured drawing instructions as replayable whiteboard explanations and compare model outputs.",
+      "use_case": "Inspect how valid model-generated drawing instructions can still yield an incorrect visual explanation.",
+      "requirements": "Browser for recorded lesson playback; Python and user-provided model API keys for new generation.",
+      "caveat": "Maintainer-run small-sample comparisons do not establish independent classroom learning outcomes.",
+      "source_urls": [
+        "https://github.com/molly554/whiteboard-ai-tutor",
+        "https://github.com/molly554/whiteboard-ai-tutor/blob/main/README.md"
+      ],
+      "reviewed_on": "2026-12-05",
+      "verification": "documentation-reviewed"
     }
   ],
   "related": [
