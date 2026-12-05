@@ -2,7 +2,7 @@
 
 Explore creative open-source AI projects for 3D, images, video, music, speech and documents, with upstream examples, setup notes and limitations.
 
-**15 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
+**16 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
 
 Find projects whose result is easy to understand: an image becomes a 3D object, a recording becomes editable notes, or a drawing becomes an animation. Discoveries are editorial picks, not a ranking by stars or a claim that every project is new. Research demos and archived projects are labeled when included.
 
@@ -47,6 +47,7 @@ Hardware requirements depend on model, quantization, context length and workload
 | [rembg](projects/rembg.md) · [upstream](https://github.com/danielgatis/rembg) | Batch-process product photos or prepare transparent image assets for a website. | A supported Python version and a CPU or GPU backend; local ONNX models download on first use. |
 | [MFLUX](projects/mflux.md) · [upstream](https://github.com/mflux-community/mflux) | Experiment with local image generation while keeping prompts and the creative workflow on an Apple Silicon machine. | An Apple Silicon Mac with a compatible MLX environment; install with uv or Python tooling and download the selected model on first use. |
 | [Upscayl](projects/upscayl.md) · [upstream](https://github.com/upscayl/upscayl) · [demo / examples](https://github.com/upscayl/upscayl/blob/main/COMPARISONS.MD) | Enlarge a small illustration or pixelated image before using it in a presentation or design draft. | Install the desktop release for your operating system and use a Vulkan-compatible GPU; many integrated GPUs are unsupported. |
+| [ViralForge](projects/viralforge.md) · [upstream](https://github.com/fendouai/ViralForge) · [demo / examples](https://github.com/fendouai/ViralForge) | Inspect pacing and reuse an editable video project structure in a coding-agent workflow. | Node.js, Python, FFmpeg and the documented local analysis dependencies. |
 
 ## Music and speech
 
