@@ -299,6 +299,22 @@
       ],
       "reviewed_on": "2026-09-12",
       "verification": "documentation-reviewed"
+    },
+    {
+      "id": "nexior",
+      "name": "Nexior",
+      "url": "https://github.com/AceDataCloud/Nexior",
+      "category": "Images and video",
+      "summary": "Self-hostable, MIT-licensed media workspace for generating images and video from a browser.",
+      "use_case": "Set up a branded workspace that a creative team can use to turn a product brief and reference media into draft assets.",
+      "requirements": "Docker Compose or the documented Node deployment, plus an Ace Data Cloud account and API key for hosted generation.",
+      "caveat": "Self-hosting runs the application on your infrastructure. Model generation still uses a metered cloud API and does not include local model weights.",
+      "source_urls": [
+        "https://github.com/AceDataCloud/Nexior",
+        "https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide"
+      ],
+      "reviewed_on": "2026-12-21",
+      "verification": "documentation-reviewed"
     }
   ],
   "related": [
