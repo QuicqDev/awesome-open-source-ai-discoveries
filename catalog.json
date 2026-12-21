@@ -299,6 +299,24 @@
       ],
       "reviewed_on": "2026-09-12",
       "verification": "documentation-reviewed"
+    },
+    {
+      "id": "lynote-ai-study-agent",
+      "name": "Lynote AI Study Agent",
+      "url": "https://github.com/lynote-ai/ai-study-agent",
+      "demo_url": "https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor",
+      "demo_note": "Upstream skill instructions and examples",
+      "category": "Documents and knowledge",
+      "summary": "Turn source notes into study paths and quizzes through a tutor skill with table-driven action permissions.",
+      "use_case": "Inspect which study changes require confirmation and compare scripted model behavior with a reproducible mock runner.",
+      "requirements": "Python for the skill and benchmark; an Agent Skills host for tutoring; Docker and a user-provided model key for the own-material chapter-path app.",
+      "caveat": "Maintainer-authored scripted behavior checks do not establish independent learning outcomes or native tool-call behavior.",
+      "source_urls": [
+        "https://github.com/lynote-ai/ai-study-agent",
+        "https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md"
+      ],
+      "reviewed_on": "2026-12-21",
+      "verification": "documentation-reviewed"
     }
   ],
   "related": [

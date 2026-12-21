@@ -2,7 +2,7 @@
 
 Explore creative open-source AI projects for 3D, images, video, music, speech and documents, with upstream examples, setup notes and limitations.
 
-**15 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/llms.txt)
+**16 curated entries** · [Browse by task](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/catalog.json) · [Agent index](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/llms.txt)
 
 Find projects whose result is easy to understand: an image becomes a 3D object, a recording becomes editable notes, or a drawing becomes an animation. Discoveries are editorial picks, not a ranking by stars or a claim that every project is new. Research demos and archived projects are labeled when included.
 
@@ -63,6 +63,7 @@ Hardware requirements depend on model, quantization, context length and workload
 |---|---|---|
 | [Docling](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/projects/docling.md) · [upstream](https://github.com/docling-project/docling) · [demo / examples](https://docling-project.github.io/docling/examples/) | Prepare a collection of reports for search, retrieval or a document-processing application. | A supported Python environment and the docling package; download the models required by the selected local parsing pipeline. |
 | [Surya](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/projects/surya.md) · [upstream](https://github.com/datalab-to/surya) · [demo / examples](https://github.com/datalab-to/surya#examples) | Explore how a document parser identifies text, tables and page structure in a scanned document. | Python and surya-ocr plus an inference backend: the reviewed instructions use vLLM for NVIDIA GPUs or llama.cpp for CPU and Apple Silicon. |
+| [Lynote AI Study Agent](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/projects/lynote-ai-study-agent.md) · [upstream](https://github.com/lynote-ai/ai-study-agent) · [demo / examples](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) | Inspect which study changes require confirmation and compare scripted model behavior with a reproducible mock runner. | Python for the skill and benchmark; an Agent Skills host for tutoring; Docker and a user-provided model key for the own-material chapter-path app. |
 
 ## Playful experiments
 
@@ -576,3 +577,35 @@ Use the upstream documentation for installation and examples. We link to the cre
 ## Improve this entry
 
 Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/CONTRIBUTING.md). Entry ID: `animated-drawings`.
+
+
+# Lynote AI Study Agent: Inspect which study changes require confirmation and compare scripted model behavior with a reproducible mock runner
+
+Turn source notes into study paths and quizzes through a tutor skill with table-driven action permissions.
+
+## Demo or examples
+
+[Explore the creator’s demo or examples](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor)
+
+Upstream skill instructions and examples
+
+[Upstream project](https://github.com/lynote-ai/ai-study-agent) · [Back to collection](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/README.md#documents-and-knowledge)
+
+| Field | Details |
+|---|---|
+| Category | Documents and knowledge |
+| Use case | Inspect which study changes require confirmation and compare scripted model behavior with a reproducible mock runner. |
+| Requirements | Python for the skill and benchmark; an Agent Skills host for tutoring; Docker and a user-provided model key for the own-material chapter-path app. |
+| Caveat | Maintainer-authored scripted behavior checks do not establish independent learning outcomes or native tool-call behavior. |
+| Evidence | documentation-reviewed |
+| Documentation reviewed | 2026-12-21 |
+
+## Sources and getting started
+
+[Source 1](https://github.com/lynote-ai/ai-study-agent) · [Source 2](https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md)
+
+Use the upstream documentation for installation and examples. We link to the creator’s demonstrations rather than presenting their work as our own. Confirm current software and model terms before use.
+
+## Improve this entry
+
+Submit a correction or a compatibility report through [the contribution guide](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/blob/main/CONTRIBUTING.md). Entry ID: `lynote-ai-study-agent`.

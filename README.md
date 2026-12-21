@@ -2,7 +2,7 @@
 
 Explore creative open-source AI projects for 3D, images, video, music, speech and documents, with upstream examples, setup notes and limitations.
 
-**15 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
+**16 curated entries** · [Browse by task](#browse-by-task) · [Suggest a project](https://github.com/QuicqDev/awesome-open-source-ai-discoveries/issues/new?template=suggest-project.yml) · [JSON catalog](catalog.json) · [Agent index](llms.txt)
 
 Find projects whose result is easy to understand: an image becomes a 3D object, a recording becomes editable notes, or a drawing becomes an animation. Discoveries are editorial picks, not a ranking by stars or a claim that every project is new. Research demos and archived projects are labeled when included.
 
@@ -63,6 +63,7 @@ Hardware requirements depend on model, quantization, context length and workload
 |---|---|---|
 | [Docling](projects/docling.md) · [upstream](https://github.com/docling-project/docling) · [demo / examples](https://docling-project.github.io/docling/examples/) | Prepare a collection of reports for search, retrieval or a document-processing application. | A supported Python environment and the docling package; download the models required by the selected local parsing pipeline. |
 | [Surya](projects/surya.md) · [upstream](https://github.com/datalab-to/surya) · [demo / examples](https://github.com/datalab-to/surya#examples) | Explore how a document parser identifies text, tables and page structure in a scanned document. | Python and surya-ocr plus an inference backend: the reviewed instructions use vLLM for NVIDIA GPUs or llama.cpp for CPU and Apple Silicon. |
+| [Lynote AI Study Agent](projects/lynote-ai-study-agent.md) · [upstream](https://github.com/lynote-ai/ai-study-agent) · [demo / examples](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) | Inspect which study changes require confirmation and compare scripted model behavior with a reproducible mock runner. | Python for the skill and benchmark; an Agent Skills host for tutoring; Docker and a user-provided model key for the own-material chapter-path app. |
 
 ## Playful experiments
 
